@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IOAI 2027 · Study dashboard</title>
+<meta name="description" content="A personal learning dashboard for IOAI 2027 preparation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/labs.css">
+<script>try{var s=JSON.parse(localStorage.getItem('ioai27-dashboard-v1')||'{}');if(s.settings&&s.settings.theme==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
+</head>
+<body>
+<div class="shell">
+  <aside class="side" id="side" aria-label="Main navigation"></aside>
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+<div class="scrim" id="scrim" data-do="drawer-close" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Calendar and progress" aria-hidden="true" hidden></aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Content: plain data, kept apart from the app code -->
+<script src="data/curriculum.js"></script>
+<script src="data/round1.js"></script>
+<script src="data/sidequests.js"></script>
+<script src="data/resources.js"></script>
+<script src="data/exercises.js"></script>
+<script src="data/lessons-level0-a.js"></script>
+<script src="data/lessons-level0-b.js"></script>
+<script src="data/lessons-level1-kinds.js"></script>
+<script src="data/lessons-level1-data.js"></script>
+<script src="data/lessons-level1-eval-a.js"></script>
+<script src="data/lessons-level1-eval-b.js"></script>
+<script src="data/lessons-level1-algos-a.js"></script>
+<script src="data/lessons-level1-algos-b.js"></script>
+<script src="data/lessons-level1-algos-c.js"></script>
+<script src="data/lessons-level1-tools-a.js"></script>
+<script src="data/lessons-level1-tools-b.js"></script>
+<script src="data/lessons-level2-algebra.js"></script>
+<script src="data/lessons-level2-linalg-a.js"></script>
+<script src="data/lessons-level2-linalg-b.js"></script>
+<script src="data/lessons-level2-prob-a.js"></script>
+<script src="data/lessons-level2-prob-b.js"></script>
+<script src="data/lessons-level2-calc-a.js"></script>
+<script src="data/lessons-level2-calc-b.js"></script>
+<script src="data/lessons-level3-a.js"></script>
+<script src="data/lessons-level3-b.js"></script>
+<script src="data/lessons-level3-c.js"></script>
+<script src="data/lessons-level4-a.js"></script>
+<script src="data/lessons-level4-b.js"></script>
+
+<!-- App code -->
+<script src="js/util.js"></script>
+<script src="js/store.js"></script>
+<script src="js/plan.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/game.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/views-home.js"></script>
+<script src="js/views-learn.js"></script>
+<script src="js/views-planner.js"></script>
+<script src="js/views-review.js"></script>
+<script src="js/views-mock.js"></script>
+<script src="js/views-ioai.js"></script>
+<script src="js/views-settings.js"></script>
+<script src="js/views-play.js"></script>
+<script src="js/views-quests.js"></script>
+<script src="js/labs.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
